@@ -1,7 +1,5 @@
 <p align="center"><a href="README.md">日本語</a> ｜ <b>English</b></p>
 
-> **Coming soon** — the game page and the downloads are on their way.
-
 <p align="center">
   <a href="https://kokuren333.github.io/MineMineShine/"><img src="docs/title.jpg" alt="Title screen of Mine Mine Shine. Tap to open the game in your browser" width="100%"></a>
 </p>
@@ -96,7 +94,7 @@ Built and start-up checked on Ubuntu 26.04. Not yet checked on other systems.
 
 ## Playing with friends (1 to 4 players)
 
-1. **Everyone uses the same version.** It is shown at the bottom right of the title screen (now `v34`). Windows, Linux and browser players can mix.
+1. **Everyone uses the same version.** It is shown at the bottom right of the title screen (now `v34 1226-CBAB`). Windows, Linux and browser players can mix.
 2. One player makes a room. It is the same on every version: Title → New game → Multiplayer → Make a room.
 3. Tell your friends the passphrase on the screen (4 words).
 4. They choose Multiplayer → Join by passphrase and type the same words.
@@ -136,7 +134,7 @@ Your choice is remembered. The English text is still being polished.
 
 ## About this version
 
-A test-play version of a game in development (`v34`). Expect bugs.
+A test-play version of a game in development (`v34 1226-CBAB`). Expect bugs.
 Progress is kept in your browser (browser version) or on your PC (Windows and Linux versions).
 
 ## Credits and licenses
