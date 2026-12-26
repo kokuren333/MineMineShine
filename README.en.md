@@ -27,7 +27,7 @@ The ground and the walls are made of matter, grain by grain: they break, burn an
 - **Kindle** — turn fallen monsters into allies (up to 3). Bosses join too, and you can ride them.
 - **Build** — line up 739 skills and 200 relics on your weapons and your allies.
 - **Dive** — 6 areas, 16 bosses, 48 kinds of monsters. Every seed makes new terrain.
-- **Climb** — from the village up into the sky. Reach the top of a tower of barely-reachable jumps and take home 3 rare skills.
+- **Climb** — from the village up into the sky. Reach the top of a tower of barely-reachable jumps and take home 3 rare skills, every time you make it.
 - **With friends** — 1 to 4 players. Windows, Linux, browser and phone players share a room with nothing but a passphrase.
 
 <p align="center">
@@ -94,7 +94,7 @@ Built and start-up checked on Ubuntu 26.04. Not yet checked on other systems.
 
 ## Playing with friends (1 to 4 players)
 
-1. **Everyone uses the same version.** It is shown at the bottom right of the title screen (now `v34 1226-CBAB`). Windows, Linux and browser players can mix.
+1. **Everyone uses the same version.** It is shown at the bottom right of the title screen (now `v34 1226-CF1E`). Windows, Linux and browser players can mix.
 2. One player makes a room. It is the same on every version: Title → New game → Multiplayer → Make a room.
 3. Tell your friends the passphrase on the screen (4 words).
 4. They choose Multiplayer → Join by passphrase and type the same words.
@@ -134,7 +134,7 @@ Your choice is remembered. The English text is still being polished.
 
 ## About this version
 
-A test-play version of a game in development (`v34 1226-CBAB`). Expect bugs.
+A test-play version of a game in development (`v34 1226-CF1E`). Expect bugs.
 Progress is kept in your browser (browser version) or on your PC (Windows and Linux versions).
 
 ## Credits and licenses
