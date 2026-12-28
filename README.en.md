@@ -25,7 +25,7 @@ The ground and the walls are made of matter, grain by grain: they break, burn an
 
 - **Hunt** — fight with four weapons you carry at once: hammer, blade, pike and cannon.
 - **Kindle** — turn fallen monsters into allies (up to 3). Bosses join too, and you can ride them.
-- **Build** — line up 739 skills and 200 relics on your weapons and your allies.
+- **Build** — line up 593 skills and 200 relics on your weapons and your allies.
 - **Dive** — 6 areas, 16 bosses, 48 kinds of monsters. Every seed makes new terrain.
 - **Climb** — from the village up into the sky. Reach the top of a tower of barely-reachable jumps and take home 3 rare skills, every time you make it.
 - **With friends** — 1 to 4 players. Windows, Linux, browser and phone players share a room with nothing but a passphrase.
