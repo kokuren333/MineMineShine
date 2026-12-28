@@ -94,7 +94,7 @@ Built and start-up checked on Ubuntu 26.04. Not yet checked on other systems.
 
 ## Playing with friends (1 to 4 players)
 
-1. **Everyone uses the same version.** It is shown at the bottom right of the title screen (now `v34 1226-6C1F`). Windows, Linux and browser players can mix.
+1. **Everyone uses the same version.** It is shown at the bottom right of the title screen (now `v34 1228-A2F3`). Windows, Linux and browser players can mix.
 2. One player makes a room. It is the same on every version: Title → New game → Multiplayer → Make a room.
 3. Tell your friends the passphrase on the screen (4 words).
 4. They choose Multiplayer → Join by passphrase and type the same words.
@@ -134,7 +134,7 @@ Your choice is remembered. The English text is still being polished.
 
 ## About this version
 
-A test-play version of a game in development (`v34 1226-6C1F`). Expect bugs.
+A test-play version of a game in development (`v34 1228-A2F3`). Expect bugs.
 Progress is kept in your browser (browser version) or on your PC (Windows and Linux versions).
 Your total play time is shown on the title screen and in the codex.
 
